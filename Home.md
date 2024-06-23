@@ -1,0 +1,7 @@
+# Welcome to the BlockBeats wiki!
+This wiki contains information about the features of the mod with explanations, small tutorials and examples. This wiki is not yet finished in its current form and will be expanded as needed. So if something is unclear to you or you would like to ask questions, please feel free to join the Discord server.
+
+[![Discord](https://i.imgur.com/YnDoeHs.png)](https://discord.gg/AeSbNgvc7f "Join my discord server!")
+
+## DragNSounds API
+If you want to learn more about DragNSounds API, which this mod is based on, then you will find more information about it in the [documentation](https://misterjulsen.github.io/DragNSounds-API).
